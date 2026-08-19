@@ -1,0 +1,4 @@
+*.src.tar.*
+src/
+pkg/
+x86_64/
