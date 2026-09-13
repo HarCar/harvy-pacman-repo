@@ -2,6 +2,7 @@
 
 Signed `x86_64` pacman repository for:
 
+- `antigravity`
 - `google-chrome`
 - `visual-studio-code-bin`
 
