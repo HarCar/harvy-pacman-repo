@@ -2,3 +2,9 @@
 src/
 pkg/
 x86_64/
+/*.pkg.tar.zst
+/*.pkg.tar.zst.sig
+/harvy.db
+/harvy.db.*
+/harvy.files
+/harvy.files.*
